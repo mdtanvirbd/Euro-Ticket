@@ -1,0 +1,21 @@
+.tour-packages-container {
+  width: 40%;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.tour-packages-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+/* Grid styling */
+.tour-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, 1fr); 
+}
+
+

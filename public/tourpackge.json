@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/8D31B2ZN/caption.jpg",
+    "location": "Kathmandu, Nepal",
+    "title": "Kathmandu Heritage & Nature Tour",
+    "description": "Explore the rich culture and historic sites of Kathmandu including temples, markets, and beautiful landscapes.",
+    "date": "2025-09-10",
+    "Tk": 16900
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/20X63Jp0/images-1.jpg",
+    "location": "Pokhara, Nepal",
+    "title": "Pokhara Lakeside Adventure",
+    "description": "Enjoy boating on Phewa Lake, visit Devi's Fall, and take in the breathtaking views of the Annapurna range.",
+    "date": "2025-09-12",
+    "Tk": 26500
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/JjYXLzBy/Nagarkot-Sunrise-Tour.jpg",
+    "location": "Nagarkot, Nepal",
+    "title": "Nagarkot Sunrise Tour",
+    "description": "Experience the stunning sunrise over the Himalayas and enjoy nature walks in Nagarkot.",
+    "date": "2025-09-15",
+    "Tk": 28500
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/Z1S1brqN/indian-elephant-chitwan-nepal.jpg",
+    "location": "Chitwan, Nepal",
+    "title": "Chitwan Jungle Safari",
+    "description": "Go on a thrilling jungle safari in Chitwan National Park and spot rhinos, tigers, and exotic birds.",
+    "date": "2025-09-18",
+    "Tk": 24000
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/DgV5yGKJ/lumbini-pilgrimage-tours.jpg",
+    "location": "Lumbini, Nepal",
+    "title": "Lumbini Pilgrimage Tour",
+    "description": "Visit the birthplace of Lord Buddha, explore monasteries, and enjoy the peaceful gardens of Lumbini.",
+    "date": "2025-09-20",
+    "Tk": 22000
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/zV7mbjsY/images-2.jpg",
+    "location": "Everest Base Camp, Nepal",
+    "title": "Everest Base Camp Trek",
+    "description": "Embark on an adventurous trek to Everest Base Camp with spectacular views of the world's highest peak.",
+    "date": "2025-09-25",
+    "Tk": 55000
+  }
+]
